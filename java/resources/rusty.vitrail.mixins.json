@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "package": "dev.abel.rusty.mixin.vitrail",
+  "plugin": "dev.abel.rusty.mixin.vitrail.OnlyWithVitrail",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["AheadAccess", "AheadCompilerAccess", "AheadCompilerMixin", "AheadMixin", "GpuFormatsMixin", "HostReportMixin", "RefusedAccess"],
+  "injectors": { "defaultRequire": 0 }
+}

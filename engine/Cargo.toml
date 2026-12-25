@@ -1,0 +1,30 @@
+[package]
+name = "rusty"
+version = "0.1.0"
+edition = "2024"
+authors = ["therealabela"]
+license = "LGPL-3.0-only"
+publish = false
+
+[lib]
+name = "rusty"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-metal = "0.3"
+objc2-quartz-core = "0.3"
+objc2-core-foundation = "0.3"
+objc2-core-graphics = "0.3"
+# Only the window. All of it is 170 MB, several times over.
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSResponder", "NSWindow", "NSView", "NSGraphics", "objc2-core-foundation", "objc2-quartz-core"] }
+block2 = "0.6"
+dispatch2 = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false

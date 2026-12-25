@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.abel.rusty.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["OptionsMixin", "PreferredGraphicsApiMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

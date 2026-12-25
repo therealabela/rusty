@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"rusty_bench","version":"1","name":"Rusty bench","environment":"client","mixins":["bench.mixins.json"],"depends":{"minecraft":"~26.2"}}

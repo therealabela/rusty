@@ -1,0 +1,8 @@
+ref/
+target/
+build/
+stage/
+*.log
+.venv/
+art/sketches/
+__pycache__/

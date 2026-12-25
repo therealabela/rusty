@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "rusty",
+  "version": "0.1.0",
+  "name": "Rusty",
+  "description": "A graphics engine for Minecraft written in Rust, talking straight to Metal. Pick it in Video Settings, Graphics API.",
+  "authors": ["therealabela"],
+  "license": "LGPL-3.0-only",
+  "icon": "assets/rusty/icon.png",
+  "environment": "client",
+  "entrypoints": { "modmenu": ["dev.abel.rusty.settings.ModMenuEntry"] },
+  "mixins": ["rusty.mixins.json", "rusty.sodium.mixins.json", "rusty.vitrail.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25" }
+}

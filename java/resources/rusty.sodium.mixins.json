@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.abel.rusty.mixin.sodium",
+  "plugin": "dev.abel.rusty.mixin.sodium.OnlyWithSodium",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["DrawBackendMixin", "EnumOptionMixin", "VKDrawContextMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
