@@ -2,7 +2,7 @@
 use crate::{Dev, Obj};
 use dispatch2::run_on_main;
 use objc2::rc::{autoreleasepool, Retained};
-use objc2_app_kit::NSWindow;
+use objc2_app_kit::{NSScreen, NSWindow};
 use objc2_core_foundation::CGSize;
 use objc2_core_graphics::{kCGColorSpaceSRGB, CGColorSpace};
 use objc2_metal::*;
@@ -95,11 +95,16 @@ impl Surface {
         layer.setColorspace(CGColorSpace::with_name(Some(unsafe { kCGColorSpaceSRGB })).as_deref());
         let l = MainOnly(layer.clone());
         // Ixeris can put rendering on its own thread, but AppKit only answers to the main one.
-        run_on_main(move |_| {
+        run_on_main(move |main| {
             let l = l;
             let w = unsafe { &*(window as *const NSWindow) };
             let Some(view) = w.contentView() else { return false };
             l.0.setContentsScale(w.backingScaleFactor());
+            // Vulkan's picture reaches the screen with its colors untouched. Naming the screen's own color space does the
+            // same. With sRGB, macOS adjusts them to the screen, and the game looks a little darker than on Vulkan.
+            if let Some(own) = w.screen().or_else(|| NSScreen::mainScreen(main)).and_then(|s| s.colorSpace()).and_then(|c| c.CGColorSpace()) {
+                l.0.setColorspace(Some(&own));
+            }
             view.setLayer(Some(&l.0));
             view.setWantsLayer(true);
             true

@@ -18,7 +18,7 @@ objc2-quartz-core = "0.3"
 objc2-core-foundation = "0.3"
 objc2-core-graphics = "0.3"
 # Only the window. All of it is 170 MB, several times over.
-objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSResponder", "NSWindow", "NSView", "NSGraphics", "objc2-core-foundation", "objc2-quartz-core"] }
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSResponder", "NSWindow", "NSView", "NSGraphics", "NSScreen", "NSColorSpace", "objc2-core-foundation", "objc2-core-graphics", "objc2-quartz-core"] }
 block2 = "0.6"
 dispatch2 = "0.3"
 

@@ -14,10 +14,11 @@ W, H = 160, 192                      # the mark: top 112 high, square 80 by 80
 
 def mark(colors=(TEAL, DARK, COPPER), gap=0):
     g, r = gap / 2, 56 - gap / 4
+    lap = 0 if gap else 1                # touching shapes overlap by a hair, so nothing shines through
     top, square, leg = colors
-    return (f'<path fill="{top}" d="M0 0H{W - r:g}A{r:g} {r:g} 0 0 1 {W - r:g} {112 - g:g}H0Z"/>'
-            f'<path fill="{square}" d="M0 {112 + g:g}H{80 - g:g}V{H}H0Z"/>'
-            f'<path fill="{leg}" d="M{80 + g:g} {112 + g:g}L{W - g:g} {H}H{80 + g:g}Z"/>')
+    return (f'<path fill="{leg}" d="M{80 + g - lap:g} {112 + g - lap:g}L{W - g:g} {H}H{80 + g - lap:g}Z"/>'
+            f'<path fill="{square}" d="M0 {112 + g - lap:g}H{80 - g:g}V{H}H0Z"/>'
+            f'<path fill="{top}" d="M0 0H{W - r:g}A{r:g} {r:g} 0 0 1 {W - r:g} {112 - g:g}H0Z"/>')
 
 
 def svg(w, h, body, label='Rusty'):
@@ -81,4 +82,5 @@ def main():
     (OUT / 'social.svg').write_text(svg(1280, 640, f'<rect width="1280" height="640" fill="{TILE}"/><g transform="translate({(1280 - full) / 2:.1f} 142) scale({k})">{mark()}<path transform="translate({tx} {base:.1f})" fill="{CREAM}" d="{d}"/></g><path transform="translate({(1280 - lw) / 2:.1f} 502)" fill="#A9BDB9" d="{line}"/>'))
 
 
-main()
+if __name__ == "__main__":
+    main()

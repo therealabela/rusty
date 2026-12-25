@@ -1,0 +1,122 @@
+{
+ "setup": {
+  "mac": "Mac mini, M2, 8 GB",
+  "minecraft": "26.2",
+  "size": "1920x1080",
+  "render_distance": 18,
+  "mods": 165,
+  "vulkan": "the game's own Vulkan through MoltenVK, with Sodium 0.9.2 and Polydium"
+ },
+ "scenes": [
+  {
+   "name": "Forest",
+   "note": "standing still",
+   "vulkan": {
+    "fps": 456.3,
+    "low1": 223.4,
+    "worst_ms": 18.29,
+    "runs": [
+     455.7,
+     456.9
+    ]
+   },
+   "rusty": {
+    "fps": 789.0,
+    "low1": 311.5,
+    "worst_ms": 23.8,
+    "runs": [
+     805.0,
+     773.1
+    ]
+   }
+  },
+  {
+   "name": "Desert flight",
+   "note": "flying in a circle",
+   "vulkan": {
+    "fps": 389.0,
+    "low1": 132.4,
+    "worst_ms": 22.76,
+    "runs": [
+     389.6,
+     388.3
+    ]
+   },
+   "rusty": {
+    "fps": 577.5,
+    "low1": 174.9,
+    "worst_ms": 27.35,
+    "runs": [
+     579.3,
+     575.7
+    ]
+   }
+  },
+  {
+   "name": "Flight, Mellow",
+   "note": "with the shader pack",
+   "vulkan": {
+    "fps": 157.0,
+    "low1": 59.2,
+    "worst_ms": 63.06,
+    "runs": [
+     157.3,
+     156.7
+    ]
+   },
+   "rusty": {
+    "fps": 224.3,
+    "low1": 77.2,
+    "worst_ms": 55.16,
+    "runs": [
+     222.2,
+     226.5
+    ]
+   }
+  },
+  {
+   "name": "The Nether",
+   "note": "standing still",
+   "vulkan": {
+    "fps": 1344.4,
+    "low1": 435.1,
+    "worst_ms": 14.37,
+    "runs": [
+     1342.0,
+     1346.8
+    ]
+   },
+   "rusty": {
+    "fps": 1505.9,
+    "low1": 423.2,
+    "worst_ms": 28.78,
+    "runs": [
+     1500.5,
+     1511.3
+    ]
+   }
+  },
+  {
+   "name": "The End",
+   "note": "standing still",
+   "vulkan": {
+    "fps": 2088.6,
+    "low1": 579.0,
+    "worst_ms": 16.39,
+    "runs": [
+     2093.6,
+     2083.7
+    ]
+   },
+   "rusty": {
+    "fps": 2421.0,
+    "low1": 665.3,
+    "worst_ms": 13.01,
+    "runs": [
+     2437.9,
+     2404.1
+    ]
+   }
+  }
+ ]
+}
