@@ -18,6 +18,8 @@ rm -rf build/classes && mkdir -p build/classes/natives
 [ -f build/classes/dev/abel/rusty/RustyBackend.class ]
 cp -R java/resources/. build/classes/
 cp engine/target/release/librusty.dylib build/classes/natives/
+mkdir -p build/classes/META-INF/licenses/rusty
+cp LICENSE COPYING THIRD-PARTY.txt build/classes/META-INF/licenses/rusty/
 "$JDK/bin/jar" --create --file "build/rusty-$VERSION.jar" -C build/classes .
 echo "built build/rusty-$VERSION.jar ($(du -h "build/rusty-$VERSION.jar" | cut -f1))"
 

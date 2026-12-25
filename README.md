@@ -87,7 +87,7 @@ You need:
 - [Sodium](https://modrinth.com/mod/sodium) 0.9.2, for now
 
 Then:
-1. Put the Rusty jar in your `mods` folder. There is no download yet. The first one will be on the [releases page](https://github.com/therealabela/rusty/releases).
+1. Download the jar from the [releases page](https://github.com/therealabela/rusty/releases) and put it in your `mods` folder.
 2. Start the game and open Options, Video Settings.
 3. Set **Graphics API** to **Rusty** and restart.
 
@@ -99,7 +99,7 @@ To go back, pick Vulkan in the same place. If the game ever fails to start on Ru
 - Everything the game draws: worlds, mobs, items, particles, menus, all three dimensions
 - Sodium's chunks, with hidden blocks skipped
 - Shader packs through [Vitrail](https://modrinth.com/mod/vitrail). Tested with Mellow
-- An on/off switch for every part, in Rusty's own settings
+- An on/off switch for every part, in Rusty's own settings. You open them with [Mod Menu](https://modrinth.com/mod/modmenu)
 
 **Not yet**
 - Windows, Linux and Intel Macs. Rusty only speaks Metal
@@ -119,6 +119,6 @@ To go back, pick Vulkan in the same place. If the game ever fails to start on Ru
 
 ## License
 
-[LGPL-3.0](LICENSE). You can use and change Rusty. If you share a changed version, keep it open and say where it came from.
+[LGPL-3.0](LICENSE). You can use and change Rusty. If you share a changed version, keep it open and say where it came from. The Rust libraries it is built with are listed in [`THIRD-PARTY.txt`](THIRD-PARTY.txt).
 
 Rusty is not made by, or connected to, Mojang, Microsoft, the Rust Foundation, or the makers of Sodium and Vitrail. The word in the logo is set in [Sora](https://github.com/sora-xor/sora-font), under the SIL Open Font License.
